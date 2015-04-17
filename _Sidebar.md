@@ -1,6 +1,6 @@
 [Home](https://github.com/Invoke-IR/PowerForensics/wiki)
 
-[Installation](https://github.com/Invoke-IR/PowerForensics/wiki)
+[Installation](https://github.com/Invoke-IR/PowerForensics/wiki/Installation)
 
 Cmdlets
 * [Get-MBR](https://github.com/Invoke-IR/PowerForensics/wiki/Get-MBR)
