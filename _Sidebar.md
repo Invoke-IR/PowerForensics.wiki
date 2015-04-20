@@ -19,4 +19,4 @@ Cmdlets
 * [Copy-FileRaw](https://github.com/Invoke-IR/PowerForensics/wiki/Copy-FileRaw)
 
 Types
-* 
+* [InvokeIR.PowerForensics.NTFS.MasterBootRecord](https://github.com/Invoke-IR/PowerForensics/wiki/Copy-FileRaw)
