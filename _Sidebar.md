@@ -1,6 +1,7 @@
 [Home](https://github.com/Invoke-IR/PowerForensics/wiki)
 
-[Installation](https://github.com/Invoke-IR/PowerForensics/wiki/Installation)
+Getting Started
+* [Installation](https://github.com/Invoke-IR/PowerForensics/wiki/Installation)
 
 Cmdlets
 * [Get-MBR](https://github.com/Invoke-IR/PowerForensics/wiki/Get-MBR)
@@ -19,4 +20,4 @@ Cmdlets
 * [Copy-FileRaw](https://github.com/Invoke-IR/PowerForensics/wiki/Copy-FileRaw)
 
 Types
-* [InvokeIR.PowerForensics.NTFS.MasterBootRecord](https://github.com/Invoke-IR/PowerForensics/wiki/Copy-FileRaw)
+*
