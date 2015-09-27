@@ -20,3 +20,7 @@ public class PartitionEntry
         public readonly uint EndSector;
 }
 ```
+
+## Properties ##
+
+## Methods ##
