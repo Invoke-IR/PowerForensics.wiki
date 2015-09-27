@@ -5,6 +5,7 @@ Getting Started
 
 Documentation
 * [MasterBootRecord](https://github.com/Invoke-IR/PowerForensics/wiki/MasterBootRecord-Class)
+* [PartitionEntry](https://github.com/Invoke-IR/PowerForensics/wiki/PartitionEntry-Class)
 
 Cmdlets
 * [Get-MBR](https://github.com/Invoke-IR/PowerForensics/wiki/Get-MBR)
