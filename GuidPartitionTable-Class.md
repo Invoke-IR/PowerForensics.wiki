@@ -1,7 +1,7 @@
 
 
 ## Syntax ##
-```
+```cs
 public class GuidPartitionTable
 {
         public readonly Version Revision;
