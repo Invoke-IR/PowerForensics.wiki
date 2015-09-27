@@ -1,4 +1,4 @@
-# GuidPartitionTable Class #
+
 
 ## Syntax ##
 ```
