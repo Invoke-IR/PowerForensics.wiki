@@ -8,6 +8,7 @@ Documentation
 * [PartitionEntry](https://github.com/Invoke-IR/PowerForensics/wiki/PartitionEntry-Class)
 * [GuidPartitionTable](https://github.com/Invoke-IR/PowerForensics/wiki/GuidPartitionTable)
 * [GuidPartitionTableEntry](https://github.com/Invoke-IR/PowerForensics/wiki/GuidPartitionTableEntry)
+* [AlternateDataStream]()
 
 Cmdlets
 * [Get-MBR](https://github.com/Invoke-IR/PowerForensics/wiki/Get-MBR)
