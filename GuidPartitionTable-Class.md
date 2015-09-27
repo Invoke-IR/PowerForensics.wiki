@@ -1,6 +1,6 @@
 
 
-## Syntax ##
+### Syntax ###
 ```cs
 public class GuidPartitionTable
 {
@@ -18,6 +18,6 @@ public class GuidPartitionTable
 }
 ```
 
-## Properties ##
+### Properties ###
 
-## Methods ##
+### Methods ###
