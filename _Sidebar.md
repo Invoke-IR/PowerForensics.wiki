@@ -4,7 +4,7 @@ Getting Started
 * [Installation](https://github.com/Invoke-IR/PowerForensics/wiki/Installation)
 
 Documentation
-* [MasterBootRecord](https://github.com/Invoke-IR/PowerForensics/wiki/MasterBootRecord)
+* [MasterBootRecord](https://github.com/Invoke-IR/PowerForensics/wiki/MasterBootRecord-Class)
 
 Cmdlets
 * [Get-MBR](https://github.com/Invoke-IR/PowerForensics/wiki/Get-MBR)
