@@ -1,7 +1,7 @@
-# MasterBootRecord Class #
+
 
 ## Syntax ##
-```
+```cs
 public class MasterBootRecord
 {
     public readonly string MBRSignature;
