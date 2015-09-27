@@ -3,6 +3,9 @@
 Getting Started
 * [Installation](https://github.com/Invoke-IR/PowerForensics/wiki/Installation)
 
+Documentation
+* [MasterBootRecord](https://github.com/Invoke-IR/PowerForensics/wiki/MasterBootRecord)
+
 Cmdlets
 * [Get-MBR](https://github.com/Invoke-IR/PowerForensics/wiki/Get-MBR)
 * [Get-PartitionTable](https://github.com/Invoke-IR/PowerForensics/wiki/Get-PartitionTable)
