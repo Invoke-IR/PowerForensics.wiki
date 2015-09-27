@@ -1,7 +1,7 @@
-# PartitionEntry Class #
+
 
 ## Syntax ##
-```
+```cs
 public class PartitionEntry
 {
         public readonly bool Bootable;
