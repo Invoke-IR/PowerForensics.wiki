@@ -1,6 +1,6 @@
 
 
-## Syntax ##
+### Syntax ###
 ```cs
 public class MasterBootRecord
 {
@@ -11,6 +11,6 @@ public class MasterBootRecord
 }
 ```
 
-## Properties ##
+### Properties ###
 
-## Methods ##
+### Methods ###
