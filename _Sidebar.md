@@ -22,7 +22,12 @@ Documentation
 * PowerForensics.Ext4
 * PowerForensics.Ntfs
 * PowerForensics.Formats
+  * [HexDump](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [Mactime](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
 * PowerForensics.Registry
 * PowerForensics.Utilities
+  * [DD](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [Hash](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [Rot13](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
 
 Cmdlets
