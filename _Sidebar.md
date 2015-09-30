@@ -11,14 +11,14 @@ Documentation
   * [GuidPartitionTableEntry](https://github.com/Invoke-IR/PowerForensics/wiki/GuidPartitionTableEntry-Class)
 * PowerForensics.Artifacts
   * [AlternateDataStream](https://github.com/Invoke-IR/PowerForensics/wiki/AlternateDataStream-Class)
+  * [Amcache](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [NetworkList](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
-  * [NetworkList](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
-  * [NetworkList](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
-  * [NetworkList](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
-  * [NetworkList](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
-  * [NetworkList](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
-  * [NetworkList](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
-  * [NetworkList](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [Prefetch](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [ScheduledJob](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [ScheduledTask](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [Timezone](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [UserAssist](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [VolumeShadowCopy](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
 * PowerForensics.Ext4
 * PowerForensics.Ntfs
 * PowerForensics.Formats
