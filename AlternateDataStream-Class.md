@@ -2,7 +2,7 @@
 
 ### Syntax ###
 ```cs
-public class MasterBootRecord
+public class AlternateDataStream
 {
     public readonly string FullName;
     public readonly string Name;
