@@ -12,6 +12,24 @@ public class ForensicTimeline
     public readonly string FileName;
     public readonly uint Index;
     public readonly string Comment;
+
+    internal ForensicTimeline(DateTime date, string activity, string source, string user, string computername, string fileName, uint index, string comment)
+
+    public static ForensicTimeline Get(Amcache input)
+    public static ForensicTimeline[] GetInstances(Amcache[] input)
+    public static ForensicTimeline[] Get(Prefetch input)
+    public static ForensicTimeline[] GetInstances(Prefetch[] input)
+    public static ForensicTimeline Get(ScheduledJob input)
+    public static ForensicTimeline[] GetInstances(ScheduledJob[] input)
+    public static ForensicTimeline Get(UserAssist input)
+    public static ForensicTimeline[] GetInstances(UserAssist[] input)
+    public static ForensicTimeline[] Get(FileRecord input)
+    public static ForensicTimeline[] GetInstances(FileRecord[] input)
+    public static ForensicTimeline Get(UsnJrnl input)
+    public static ForensicTimeline[] GetInstances(UsnJrnl[] input)
+    public static ForensicTimeline Get(NamedKey input)
+    public static ForensicTimeline[] GetInstances(NamedKey[] input)
+    public static string ToFriendlyString(ACTIVITY_TYPE type)
 }
 ```
 
