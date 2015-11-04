@@ -2,11 +2,21 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class ValueKey : Cell
 {
-    public readonly string FullName;
+    // Properties
+    public readonly string HivePath;
+    public readonly string Key;
+    public readonly uint DataLength;
+    public readonly VALUE_KEY_DATA_TYPES DataType;
     public readonly string Name;
-    public readonly string StreamName;
+
+    // Static Methods
+    public static ValueKey Get(string path, string key, string val)
+    public static ValueKey[] GetInstances(string path, string key)
+
+    // Instance Methods
+    public byte[] GetData()
 }
 ```
 
