@@ -4,9 +4,10 @@
 ```cs
 public class AlternateDataStream
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    // Static Methods
+    public static byte[] GetHiveBytes(string path)
+    public static NamedKey GetRootKey(string path)
+    internal static NamedKey GetRootKey(byte[] bytes, string path)
 }
 ```
 
