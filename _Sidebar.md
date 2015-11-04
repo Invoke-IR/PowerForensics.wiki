@@ -15,10 +15,8 @@ Documentation
   * [NetworkList](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [Prefetch](https://github.com/Invoke-IR/PowerForensics/wiki/Prefetch-Class)
   * [ScheduledJob](https://github.com/Invoke-IR/PowerForensics/wiki/ScheduledJob-Class)
-  * [ScheduledTask](https://github.com/Invoke-IR/PowerForensics/wiki/ScheduledTask-Class)
   * [Timezone](https://github.com/Invoke-IR/PowerForensics/wiki/Timezone-Class)
   * [UserAssist](https://github.com/Invoke-IR/PowerForensics/wiki/UserAssist-Class)
-  * [VolumeShadowCopy](https://github.com/Invoke-IR/PowerForensics/wiki/VolumeShadowCopy-Class)
 * PowerForensics.Ntfs
   * [Attr](https://github.com/Invoke-IR/PowerForensics/wiki/Attr-Class)
   * [AttrDef](https://github.com/Invoke-IR/PowerForensics/wiki/AttrDef-Class)
