@@ -2,14 +2,10 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+static class Rot13
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    public static string Transform(string value)
 }
 ```
-
-### Properties ###
 
 ### Methods ###
