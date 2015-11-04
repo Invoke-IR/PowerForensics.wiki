@@ -2,14 +2,13 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class DataRun
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    public readonly long StartCluster;
+    public readonly long ClusterLength;
+    public readonly bool Sparse;
+    public readonly bool Compressed;
 }
 ```
 
 ### Properties ###
-
-### Methods ###
