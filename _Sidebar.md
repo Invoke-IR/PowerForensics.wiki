@@ -11,7 +11,7 @@ Documentation
   * [GuidPartitionTableEntry](https://github.com/Invoke-IR/PowerForensics/wiki/GuidPartitionTableEntry-Class)
 * PowerForensics.Artifacts
   * [AlternateDataStream](https://github.com/Invoke-IR/PowerForensics/wiki/AlternateDataStream-Class)
-  * [Amcache](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [Amcache](https://github.com/Invoke-IR/PowerForensics/wiki/Amcache-Class)
   * [NetworkList](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [Prefetch](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [ScheduledJob](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
