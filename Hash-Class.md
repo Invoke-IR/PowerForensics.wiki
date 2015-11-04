@@ -2,11 +2,11 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class Hash
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    private static HashAlgorithm GetAlgorithm(string algorithm)
+    internal static string Get(byte[] bytes, string algorithm)
+    internal static string Get(byte[] bytes, int count, string algorithm)
 }
 ```
 
