@@ -2,14 +2,10 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class ValueList : Cell
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    public readonly uint[] Offset;
 }
 ```
 
 ### Properties ###
-
-### Methods ###
