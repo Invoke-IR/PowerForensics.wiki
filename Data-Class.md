@@ -2,14 +2,10 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class Data : Attr
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    public readonly byte[] RawData;
 }
 ```
 
 ### Properties ###
-
-### Methods ###
