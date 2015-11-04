@@ -9,6 +9,4 @@ public class DD
 }
 ```
 
-### Properties ###
-
 ### Methods ###
