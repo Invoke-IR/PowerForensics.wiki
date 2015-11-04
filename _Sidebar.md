@@ -49,8 +49,8 @@ Documentation
   * [VolumeInformation](https://github.com/Invoke-IR/PowerForensics/wiki/VolumeInformation-Class)
   * [VolumeName](https://github.com/Invoke-IR/PowerForensics/wiki/VolumeName-Class)
 * PowerForensics.Formats
-  * [HexDump](https://github.com/Invoke-IR/PowerForensics/wiki/HexDump-Class)
   * [ForensicTimeline](https://github.com/Invoke-IR/PowerForensics/wiki/ForensicTimeline-Class)
+  * [HexDump](https://github.com/Invoke-IR/PowerForensics/wiki/HexDump-Class)
 * PowerForensics.Registry
   * [Cell](https://github.com/Invoke-IR/PowerForensics/wiki/Cell-Class)
   * [HashedLeaf](https://github.com/Invoke-IR/PowerForensics/wiki/HashedLeaf-Class)
