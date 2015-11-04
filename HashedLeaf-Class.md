@@ -4,6 +4,7 @@
 ```cs
 public class AlternateDataStream
 {
+    // Properties
     public readonly uint[] HashValue;
 
     // Constructors
