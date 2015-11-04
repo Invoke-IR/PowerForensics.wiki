@@ -4,12 +4,12 @@
 ```cs
 public class AlternateDataStream
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    public readonly uint[] HashValue;
+
+    internal HashedLeaf(byte[] bytes)
 }
 ```
 
 ### Properties ###
 
-### Methods ###
+### Constructors ###
