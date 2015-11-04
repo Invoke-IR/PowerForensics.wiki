@@ -4,12 +4,10 @@
 ```cs
 public class AlternateDataStream
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    public ATTR_TYPE Name;
+    public string NameString;
+    public ushort AttributeId;
 }
 ```
 
 ### Properties ###
-
-### Methods ###
