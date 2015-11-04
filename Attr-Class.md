@@ -2,7 +2,7 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class Attr
 {
     public ATTR_TYPE Name;
     public string NameString;
