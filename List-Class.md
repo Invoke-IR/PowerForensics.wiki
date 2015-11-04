@@ -2,11 +2,17 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class List
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    // Properties
+    public int Size;
+    public string Signature;
+    public bool Allocated;
+    public ushort Count;
+    public uint[] Offset;
+
+    // Static Methods
+    internal static List Factory(byte[] bytes, byte[] subKeyListBytes, string type)
 }
 ```
 
