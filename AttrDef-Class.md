@@ -2,11 +2,20 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class AttrDef
 {
-    public readonly string FullName;
+    // Properties
     public readonly string Name;
-    public readonly string StreamName;
+    public readonly uint Type;
+    public readonly uint DisplayRule;
+    public readonly string CollationRule;
+    public readonly ATTR_DEF_ENTRY Flags;
+    public readonly ulong MinSize;
+    public readonly ulong MaxSize;
+
+    // Static Methods
+    public static AttrDef[] GetInstances(string volume)
+    public static AttrDef[] GetInstancesByPath(string path)
 }
 ```
 
