@@ -4,6 +4,7 @@
 ```cs
 public class Amcache
 {
+    // Properties
     public readonly string ProductName;
     public readonly string CompanyName;
     public readonly uint FileSize;
@@ -14,6 +15,10 @@ public class Amcache
     public readonly string Path;
     public readonly DateTime ModifiedTime2;
     public readonly string Hash;
+
+    // Static Methods
+    public static Amcache[] GetInstances(string volume)
+    public static Amcache[] GetInstancesByPath(string hivePath)
 }
 ```
 
