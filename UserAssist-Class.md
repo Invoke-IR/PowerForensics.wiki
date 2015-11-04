@@ -2,11 +2,12 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class UserAssist
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    public readonly string Path;
+    public readonly uint RunCount;
+    public readonly uint FocusTime;
+    public readonly DateTime LastExecutionTime;
 }
 ```
 
