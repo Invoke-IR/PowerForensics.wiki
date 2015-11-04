@@ -24,7 +24,6 @@ Documentation
   * [AttrRef](https://github.com/Invoke-IR/PowerForensics/wiki/AttrRef-Class)
   * [BadClus](https://github.com/Invoke-IR/PowerForensics/wiki/BadClus-Class)
   * [Bitmap](https://github.com/Invoke-IR/PowerForensics/wiki/Bitmap-Class)
-  * [CommonHeader](https://github.com/Invoke-IR/PowerForensics/wiki/CommonHeader-Class)
   * [Data](https://github.com/Invoke-IR/PowerForensics/wiki/Data-Class)
   * [DataRun](https://github.com/Invoke-IR/PowerForensics/wiki/DataRun-Class)
   * [EA](https://github.com/Invoke-IR/PowerForensics/wiki/EA-Class)
