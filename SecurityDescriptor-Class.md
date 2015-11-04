@@ -2,11 +2,14 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class SecurityDescriptor
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    // Properties
+    public readonly SECURITY_KEY_CONTROLS Control;
+    public readonly byte[] Owner;
+    public readonly byte[] Group;
+    public readonly byte[] SACL;
+    public readonly byte[] DACL;
 }
 ```
 
