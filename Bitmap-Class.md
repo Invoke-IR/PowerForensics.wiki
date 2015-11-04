@@ -2,11 +2,17 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class Bitmap
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    // Properties
+    public ulong Cluster;
+    public bool InUse;
+
+    // Static Methods
+    public static Bitmap Get(string volume, ulong cluster)
+    public static Bitmap GetByPath(string path, ulong cluster)
+    public static Bitmap[] GetInstances(string volume)
+    public static Bitmap[] GetInstancesByPath(string path)
 }
 ```
 
