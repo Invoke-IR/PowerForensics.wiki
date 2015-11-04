@@ -4,12 +4,9 @@
 ```cs
 public class AlternateDataStream
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    public readonly uint ReferenceCount;
+    public readonly SecurityDescriptor Descriptor;
 }
 ```
 
 ### Properties ###
-
-### Methods ###
