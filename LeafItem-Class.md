@@ -2,11 +2,8 @@
 
 ### Syntax ###
 ```cs
-public class LeafItem
+public class LeafItem : List
 {
-    // Constructor
-    internal LeafItem(byte[] bytes)
+
 }
 ```
-
-### Constructors ###
