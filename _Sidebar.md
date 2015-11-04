@@ -57,7 +57,6 @@ Documentation
   * [Cell](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [HashedLeaf](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [Helper](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
-  * [HiveBin](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [Leaf](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [LeafItem](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [List](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
