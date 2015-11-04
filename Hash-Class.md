@@ -10,6 +10,4 @@ public class Hash
 }
 ```
 
-### Properties ###
-
 ### Methods ###
