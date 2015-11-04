@@ -2,11 +2,25 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class NamedKey
 {
+    // Properties
+    public readonly string HivePath;
+    public readonly DateTime WriteTime;
+    public readonly uint NumberOfSubKeys;
+    public readonly uint NumberOfVolatileSubKeys;
+    public readonly uint NumberOfValues;
     public readonly string FullName;
     public readonly string Name;
-    public readonly string StreamName;
+
+    // Static Methods
+    public static NamedKey[] GetInstances(string path, string key)
+    public static NamedKey[] GetInstancesRecurse(string path)
+    
+    // Instance Methods
+    public ValueKey[] GetValues()
+    public NamedKey[] GetSubKeys()
+    public SecurityDescriptor GetSecurityKey()
 }
 ```
 
