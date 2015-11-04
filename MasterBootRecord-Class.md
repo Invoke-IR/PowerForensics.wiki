@@ -14,14 +14,14 @@ public class MasterBootRecord
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-| MBRSignature  | Content Cell  |
-| DiskSignature  | Content Cell  |
+| MBRSignature  |  |
+| DiskSignature  |  |
 | BootCode |  |
 | PartitionEntry |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-| GetBytes(String)  | Content Cell  |
-| Get(String)  | Content Cell  |
+| GetBytes(String) |  |
+| Get(String)  |  |
 | GetPartitionTable() |  |
