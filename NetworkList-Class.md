@@ -2,6 +2,7 @@
 ```cs
 public class NetworkList
 {
+    // Properties
     public readonly DateTime WriteTime;
     public readonly string ProfileGuid;
     public readonly string Description;
@@ -9,6 +10,10 @@ public class NetworkList
     public readonly string DnsSuffix;
     public readonly string FirstNetwork;
     public readonly PhysicalAddress DefaultGatewayMac;
+
+    // Static Methods
+    public static NetworkList[] GetInstances()
+    public static NetworkList[] GetInstances(string hivePath)
 }
 ```
 
