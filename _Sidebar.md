@@ -52,7 +52,7 @@ Documentation
   * [VolumeName](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
 * PowerForensics.Formats
   * [HexDump](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
-  * [Mactime](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [ForensicTimeline](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
 * PowerForensics.Registry
   * [Cell](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [HashedLeaf](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
