@@ -20,9 +20,6 @@ Documentation
   * [Timezone](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [UserAssist](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [VolumeShadowCopy](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
-
-* PowerForensics.Ext4
-
 * PowerForensics.Ntfs
   * [Attr](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [AttrDef](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
@@ -54,13 +51,25 @@ Documentation
   * [VolumeBootRecord](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [VolumeInformation](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [VolumeName](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
-
 * PowerForensics.Formats
   * [HexDump](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [Mactime](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
-
 * PowerForensics.Registry
-
+  * [Cell](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [HashedLeaf](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [Helper](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [HiveBin](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [Leaf](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [LeafItem](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [List](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [NamedKey](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [OffsetRecord](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [ReferenceItem](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [RegistryHeader](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [SecurityDescriptor](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [SecurityKey](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [ValueKey](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
+  * [ValuesList](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
 * PowerForensics.Utilities
   * [DD](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [Hash](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
