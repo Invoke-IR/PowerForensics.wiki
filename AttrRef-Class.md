@@ -2,14 +2,13 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class AttrRef
 {
-    public readonly string FullName;
     public readonly string Name;
-    public readonly string StreamName;
+    public readonly ulong RecordNumber;
+    public readonly ushort SequenceNumber;
+    public readonly string NameString;
 }
 ```
 
 ### Properties ###
-
-### Methods ###
