@@ -22,7 +22,7 @@ public class Prefetch
     public static Prefetch[] GetInstances(string volume, bool fast)
     public static PREFETCH_ENABLED CheckStatus(string path)
 
-    // Instance Methods
+    // Override Methods
     public override string ToString()
 }
 ```
