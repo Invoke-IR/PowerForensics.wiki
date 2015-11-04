@@ -2,11 +2,9 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class EAInformation : Attr
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+
 }
 ```
 
