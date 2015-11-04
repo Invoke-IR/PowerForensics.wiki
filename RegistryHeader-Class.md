@@ -2,11 +2,22 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class RegistryHeader
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    // Properties
+    public readonly string Signature;
+    public readonly uint PrimarySequenceNumber;
+    public readonly uint SecondarySequenceNumber;
+    public readonly DateTime ModificationTime;
+    public readonly Version Version;
+    public readonly string FileType;
+    public readonly uint RootKeyOffset;
+    public readonly uint HiveBinsDataSize;
+    public readonly uint Checksum;
+
+    // Static Methods
+    public static byte[] GetBytes(string path)
+    public static RegistryHeader Get(string path)
 }
 ```
 
