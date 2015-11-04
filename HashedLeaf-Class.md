@@ -2,16 +2,10 @@
 
 ### Syntax ###
 ```cs
-public class HashedLeaf
+public class HashedLeaf : List
 {
-    // Properties
     public readonly uint[] HashValue;
-
-    // Constructors
-    internal HashedLeaf(byte[] bytes)
 }
 ```
 
 ### Properties ###
-
-### Constructors ###
