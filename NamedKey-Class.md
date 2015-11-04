@@ -2,7 +2,7 @@
 
 ### Syntax ###
 ```cs
-public class NamedKey
+public class NamedKey : Cell
 {
     // Properties
     public readonly string HivePath;
