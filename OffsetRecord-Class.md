@@ -2,11 +2,10 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class OffsetRecord
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    public readonly uint RelativeOffset;
+    public readonly uint Hash;
 }
 ```
 
