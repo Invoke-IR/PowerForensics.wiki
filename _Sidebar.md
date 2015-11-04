@@ -20,7 +20,6 @@ Documentation
 * PowerForensics.Ntfs
   * [Attr](https://github.com/Invoke-IR/PowerForensics/wiki/Attr-Class)
   * [AttrDef](https://github.com/Invoke-IR/PowerForensics/wiki/AttrDef-Class)
-  * [AttributeFactory](https://github.com/Invoke-IR/PowerForensics/wiki/AttributeFactory-Class)
   * [AttributeList](https://github.com/Invoke-IR/PowerForensics/wiki/AttributeList-Class)
   * [AttrRef](https://github.com/Invoke-IR/PowerForensics/wiki/AttrRef-Class)
   * [BadClus](https://github.com/Invoke-IR/PowerForensics/wiki/BadClus-Class)
