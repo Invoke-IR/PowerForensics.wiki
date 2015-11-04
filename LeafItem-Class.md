@@ -2,7 +2,7 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class LeafItem
 {
     // Constructor
     internal LeafItem(byte[] bytes)
