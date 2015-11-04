@@ -2,14 +2,11 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class BadClus
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    public readonly long Cluster;
+    public readonly bool Bad;
 }
 ```
 
 ### Properties ###
-
-### Methods ###
