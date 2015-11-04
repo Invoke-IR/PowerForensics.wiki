@@ -2,7 +2,7 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class HashedLeaf
 {
     // Properties
     public readonly uint[] HashValue;
