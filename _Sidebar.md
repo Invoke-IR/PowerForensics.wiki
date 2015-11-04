@@ -60,7 +60,6 @@ Documentation
   * [List](https://github.com/Invoke-IR/PowerForensics/wiki/List-Class)
   * [NamedKey](https://github.com/Invoke-IR/PowerForensics/wiki/NamedKey-Class)
   * [OffsetRecord](https://github.com/Invoke-IR/PowerForensics/wiki/OffsetRecord-Class)
-  * [ReferenceItem](https://github.com/Invoke-IR/PowerForensics/wiki/ReferenceItem-Class)
   * [RegistryHeader](https://github.com/Invoke-IR/PowerForensics/wiki/RegistryHeader-Class)
   * [SecurityDescriptor](https://github.com/Invoke-IR/PowerForensics/wiki/SecurityDescriptor-Class)
   * [SecurityKey](https://github.com/Invoke-IR/PowerForensics/wiki/SecurityKey-Class)
