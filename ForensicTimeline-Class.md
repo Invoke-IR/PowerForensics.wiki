@@ -2,11 +2,16 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class ForensicTimeline
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    public readonly DateTime Date;
+    public readonly string ActivityType;
+    public readonly string Source;
+    public readonly string User;
+    public readonly string ComputerName;
+    public readonly string FileName;
+    public readonly uint Index;
+    public readonly string Comment;
 }
 ```
 
