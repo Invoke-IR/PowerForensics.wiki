@@ -2,14 +2,12 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class Cell
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    internal int Size;
+    public bool Allocated;
+    internal string Signature;
 }
 ```
 
 ### Properties ###
-
-### Methods ###
