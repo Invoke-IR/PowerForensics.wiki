@@ -4,6 +4,7 @@
 ```cs
 public class Prefetch
 {
+    // Properties
     public readonly PREFETCH_VERSION Version;
     public readonly string Name;
     public readonly string Path;
@@ -13,6 +14,16 @@ public class Prefetch
     public readonly int DeviceCount;
     public readonly int RunCount;
     public readonly string[] DependencyFiles;
+
+    // Static Methods
+    public static Prefetch Get(string filePath)
+    public static Prefetch Get(string filePath, bool fast)
+    public static Prefetch[] GetInstances(string volume)
+    public static Prefetch[] GetInstances(string volume, bool fast)
+    public static PREFETCH_ENABLED CheckStatus(string path)
+
+    // Instance Methods
+    public override string ToString()
 }
 ```
 
