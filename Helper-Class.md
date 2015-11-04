@@ -2,7 +2,7 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class Helper
 {
     // Static Methods
     public static byte[] GetHiveBytes(string path)
