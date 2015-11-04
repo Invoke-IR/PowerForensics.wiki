@@ -4,6 +4,7 @@
 ```cs
 public class ForensicTimeline
 {
+    // Properties
     public readonly DateTime Date;
     public readonly string ActivityType;
     public readonly string Source;
@@ -13,8 +14,7 @@ public class ForensicTimeline
     public readonly uint Index;
     public readonly string Comment;
 
-    internal ForensicTimeline(DateTime date, string activity, string source, string user, string computername, string fileName, uint index, string comment)
-
+    // Static Methods
     public static ForensicTimeline Get(Amcache input)
     public static ForensicTimeline[] GetInstances(Amcache[] input)
     public static ForensicTimeline[] Get(Prefetch input)
