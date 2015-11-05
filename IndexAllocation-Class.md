@@ -2,14 +2,10 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class IndexAllocation : Attr
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    public readonly IndexEntry[] Entries;
 }
 ```
 
 ### Properties ###
-
-### Methods ###
