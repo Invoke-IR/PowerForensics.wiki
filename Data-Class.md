@@ -10,4 +10,6 @@ public class Data : Attr
 ```
 
 ### Properties ###
-* RawData
+```
+RawData - 
+```
