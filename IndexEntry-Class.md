@@ -16,12 +16,12 @@ public class IndexEntry
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| RecordNumber |  |
-| Directory |  |
-| Filename |  |
-| FullName |  |
+```
+RecordNumber - 
+Directory - 
+Filename - 
+FullName - 
+```
 
 ### Methods ###
 | Name  | Description |
