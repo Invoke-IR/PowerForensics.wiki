@@ -14,3 +14,6 @@ public class SecurityDescriptor
 ```
 
 ### Properties ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
