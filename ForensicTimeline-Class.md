@@ -34,16 +34,16 @@ public class ForensicTimeline
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| Date |  |
-| ActivityType |  |
-| Source |  |
-| User |  |
-| ComputerName |  |
-| FileName |  |
-| Index |  |
-| Comment |  |
+```
+Date - 
+ActivityType - 
+Source - 
+User - 
+ComputerName - 
+FileName - 
+Index - 
+Comment - 
+```
 
 ### Methods ###
 | Name  | Description |
