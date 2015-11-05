@@ -13,3 +13,6 @@ public class MasterFileTable
 ```
 
 ### Methods ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
