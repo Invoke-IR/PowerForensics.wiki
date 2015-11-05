@@ -10,3 +10,6 @@ public class IndexAllocation : Attr
 ```
 
 ### Properties ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
