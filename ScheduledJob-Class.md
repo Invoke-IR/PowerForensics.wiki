@@ -7,7 +7,7 @@ public class ScheduledJob
     // Properties
     public readonly PRODUCT_VERSION ProductVersion;
     public readonly ushort FileVersion;
-    public readonly Guid UUID;
+    public readonly Guid Uuid;
     public readonly ushort ErrorRetryCount;
     public readonly ushort ErrorRetryInterval;
     public readonly ushort IdleDeadline;
@@ -37,9 +37,29 @@ public class ScheduledJob
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| ProductVersion |  |
+| FileVersion |  |
+| Uuid |  |
+| ErrorRetryCount |  |
+| ErrorRetryInterval |  |
+| IdleDeadline |  |
+| IdleWait |  |
+| MaximumRuntime |  |
+| ExitCode |  |
+| Status |  |
+| Flags |  |
+| RunTime |  |
+| RunningInstanceCount |  |
+| ApplicationName |  |
+| Parameters |  |
+| WorkingDirectory |  |
+| Author |  |
+| Comment |  |
+| StartTime |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Get(string) |  |
+| GetInstances(string) |  |
+| ToString() |  |
