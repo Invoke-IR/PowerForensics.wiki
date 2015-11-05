@@ -2,11 +2,30 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class VolumeBootRecord
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    // Properties
+    public readonly string Signature;
+    public readonly MEDIA_DESCRIPTOR MediaDescriptor;
+    public readonly ushort BytesPerSector;
+    public readonly uint BytesPerCluster;
+    public readonly double BytesPerFileRecord;
+    public readonly double BytesPerIndexBlock;
+    public readonly ushort ReservedSectors;
+    public readonly ushort SectorsPerTrack;
+    public readonly ushort NumberOfHeads;
+    public readonly uint HiddenSectors;
+    public readonly ulong TotalSectors;
+    public readonly ulong MFTStartIndex;
+    public readonly ulong MFTMirrStartIndex;
+    public readonly string VolumeSerialNumber;
+    public readonly byte[] CodeSection;
+
+    // Static Methods
+    public static VolumeBootRecord Get(string volume)
+    public static VolumeBootRecord GetByPath(string path)
+    public static byte[] GetBytes(string volume)
+    public static byte[] GetBytesByPath(string path)
 }
 ```
 
