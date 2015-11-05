@@ -19,9 +19,13 @@ public class Bitmap
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Cluster |  |
+| InUse |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Get(string, ulong) |  |
+| GetByPath(string, ulong) |  |
+| GetInstances(string) |  |
+| GetInstancesByPath(string) |  |
