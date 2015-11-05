@@ -10,6 +10,4 @@ public class Data : Attr
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| RawData |  |
+* RawData
