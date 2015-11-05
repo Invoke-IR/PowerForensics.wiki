@@ -13,4 +13,5 @@ public class DD
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Get(string, string, ulong, uint, uint) |  |
+| Get(string, ulong, uint) |  |
