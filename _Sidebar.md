@@ -31,7 +31,6 @@ Documentation
   * [FileName](https://github.com/Invoke-IR/PowerForensics/wiki/FileName-Class)
   * [FileRecord](https://github.com/Invoke-IR/PowerForensics/wiki/FileRecord-Class)
   * [IndexAllocation](https://github.com/Invoke-IR/PowerForensics/wiki/IndexAllocation-Class)
-  * [IndexBlock](https://github.com/Invoke-IR/PowerForensics/wiki/IndexBlock-Class)
   * [IndexEntry](https://github.com/Invoke-IR/PowerForensics/wiki/IndexEntry-Class)
   * [IndexRoot](https://github.com/Invoke-IR/PowerForensics/wiki/IndexRoot-Class)
   * [LogFile](https://github.com/Invoke-IR/PowerForensics/wiki/LogFile-Class)
