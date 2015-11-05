@@ -4,6 +4,7 @@
 ```cs
 public class IndexAllocation : Attr
 {
+    // Properties
     public readonly IndexEntry[] Entries;
 }
 ```
