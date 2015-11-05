@@ -19,5 +19,11 @@ public class UserAssist
 ```
 
 ### Properties ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
 
 ### Methods ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
