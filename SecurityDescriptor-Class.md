@@ -14,10 +14,10 @@ public class SecurityDescriptor
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| Control |  |
-| Owner |  |
-| Group |  |
-| SACL |  |
-| DACL |  |
+```
+Control - 
+Owner - 
+Group - 
+SACL - 
+DACL
+```
