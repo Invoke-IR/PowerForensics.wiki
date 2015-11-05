@@ -4,6 +4,7 @@
 ```cs
 public class AttributeList : Attr
 {
+    // Properties
     public readonly AttrRef[] AttributeReference;
 }
 ```
