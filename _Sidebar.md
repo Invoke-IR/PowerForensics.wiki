@@ -33,7 +33,6 @@ Documentation
   * [IndexAllocation](https://github.com/Invoke-IR/PowerForensics/wiki/IndexAllocation-Class)
   * [IndexEntry](https://github.com/Invoke-IR/PowerForensics/wiki/IndexEntry-Class)
   * [IndexRoot](https://github.com/Invoke-IR/PowerForensics/wiki/IndexRoot-Class)
-  * [LogFile](https://github.com/Invoke-IR/PowerForensics/wiki/LogFile-Class)
   * [MasterFileTable](https://github.com/Invoke-IR/PowerForensics/wiki/MasterFileTable-Class)
   * [NonResident](https://github.com/Invoke-IR/PowerForensics/wiki/NonResident-Class)
   * [NonResidentHeader](https://github.com/Invoke-IR/PowerForensics/wiki/NonResidentHeader-Class)
