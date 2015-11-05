@@ -12,4 +12,4 @@ public class VolumeName : Attr
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| VolumeNameString |  |
