@@ -25,11 +25,17 @@ public class RegistryHeader
 | Name  | Description |
 | ------------- | ------------- |
 | Signature |  |
-|  |  |
-|  |  |
-|  |  |
+| PrimarySequenceNumber |  |
+| SecondarySequenceNumber |  |
+| ModificationTime |  |
+| Version |  |
+| FileType |  |
+| RootKeyOffset |  |
+| HiveBinDataSize |  |
+| Checksum |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| GetBytes(string) |  |
+| Get(string) |  |
