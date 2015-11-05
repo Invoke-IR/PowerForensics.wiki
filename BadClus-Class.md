@@ -11,7 +11,5 @@ public class BadClus
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| Cluster |  |
-| Bad |  |
+* Cluster
+* Bad
