@@ -26,7 +26,6 @@ Documentation
   * [Bitmap](https://github.com/Invoke-IR/PowerForensics/wiki/Bitmap-Class)
   * [Data](https://github.com/Invoke-IR/PowerForensics/wiki/Data-Class)
   * [DataRun](https://github.com/Invoke-IR/PowerForensics/wiki/DataRun-Class)
-  * [EAInformation](https://github.com/Invoke-IR/PowerForensics/wiki/EAInformation-Class)
   * [FileName](https://github.com/Invoke-IR/PowerForensics/wiki/FileName-Class)
   * [FileRecord](https://github.com/Invoke-IR/PowerForensics/wiki/FileRecord-Class)
   * [IndexAllocation](https://github.com/Invoke-IR/PowerForensics/wiki/IndexAllocation-Class)
