@@ -13,7 +13,9 @@ public class AttrRef
 ```
 
 ### Properties ###
-* Name
-* RecordNumber
-* SequenceNumber
-* NameString
+```
+Name - 
+RecordNumber - 
+SequenceNumber - 
+NameString - 
+```
