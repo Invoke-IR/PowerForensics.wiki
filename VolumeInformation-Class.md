@@ -13,4 +13,5 @@ public class VolumeInformation : Attr
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Version |  |
+| Flags |  |
