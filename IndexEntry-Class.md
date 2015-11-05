@@ -2,11 +2,16 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class IndexEntry
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    // Properties
+    public ulong RecordNumber;
+    public bool Directory;
+    public string Filename;
+    public string FullName;
+
+    // Static Methods
+    public static IndexEntry[] GetInstances(string path)
 }
 ```
 
