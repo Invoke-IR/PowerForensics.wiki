@@ -23,9 +23,15 @@ public class ValueKey : Cell
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| HivePath |  |
+| Key |  |
+| DataLength |  |
+| DataType |  |
+| Name |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Get(string, string, string) |  |
+| GetInstances(string, string) |  |
+| GetData() |  |
