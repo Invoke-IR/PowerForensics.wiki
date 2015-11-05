@@ -17,12 +17,12 @@ public class NonResident : Attr
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| AllocatedSize |  |
-| RealSize |  |
-| InitializedSize |  |
-| DataRun |  |
+```
+AllocatedSize - 
+RealSize - 
+InitializedSize - 
+DataRun - 
+```
 
 ### Methods ###
 | Name  | Description |
