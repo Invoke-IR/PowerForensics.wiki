@@ -44,6 +44,6 @@ public class GuidPartitionTable
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-| GetBytes(String) |  |
-| Get(String)  |  |
+| GetBytes(string) |  |
+| Get(string)  |  |
 | GetPartitionTable() |  |
