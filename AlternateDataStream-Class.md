@@ -12,8 +12,6 @@ public class AlternateDataStream
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| FullName |  |
-| Name |  |
-| StreamName |  |
+* FullName
+* Name
+* StreamName
