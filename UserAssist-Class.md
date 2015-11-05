@@ -19,12 +19,10 @@ public class UserAssist
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| Path |  |
-| RunCount |  |
-| FocusTime |  |
-| LastExecutionTime |  |
+* Path
+* RunCount
+* FocusTime
+* LastExecutionTime
 
 ### Methods ###
 | Name  | Description |
