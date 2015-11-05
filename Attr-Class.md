@@ -12,8 +12,6 @@ public class Attr
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| Name |  |
-| NameString |  |
-| AttributeId |  |
+* Name
+* NameString
+* AttributeId
