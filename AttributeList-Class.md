@@ -10,6 +10,4 @@ public class AttributeList : Attr
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| AttributeReference |  |
+* AttributeReference
