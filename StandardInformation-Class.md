@@ -23,4 +23,15 @@ public class StandardInformation : Attr
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| BornTime |  |
+| ModifiedTime |  |
+| ChangedTime |  |
+| AccessedTime |  |
+| Permission |  |
+| MaxVersionNumber |  |
+| VersionNumber |  |
+| ClassId |  |
+| OwnerId |  |
+| SecurityId |  |
+| QuotaCharged |  |
+| UpdateSequenceNumber |  |
