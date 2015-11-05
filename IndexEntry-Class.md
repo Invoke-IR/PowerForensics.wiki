@@ -18,9 +18,12 @@ public class IndexEntry
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| RecordNumber |  |
+| Directory |  |
+| FileName |  |
+| FullName |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| GetInstances(string) |  |
