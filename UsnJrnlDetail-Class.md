@@ -19,9 +19,13 @@ public class UsnJrnlDetail
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| MaxSize |  |
+| AllocationDelta |  |
+| UsnId |  |
+| LowestUsn |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Get(string) |  |
+| GetBytes(string) |  |
