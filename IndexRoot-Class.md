@@ -15,11 +15,11 @@ public class IndexRoot : Attr
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| AttributeType |  |
-| CollationSortingRule |  |
-| IndexSize |  |
-| ClustersPerIndexRecord |  |
-| Flags |  |
-| Entries |  |
+```
+AttributeType - 
+CollationSortingRule - 
+IndexSize - 
+ClustersPerIndexRecord - 
+Flags - 
+Entries - 
+```
