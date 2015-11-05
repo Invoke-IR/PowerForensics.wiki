@@ -13,4 +13,6 @@ public class PartitionEntry
 ```
 
 ### Properties ###
-
+| Name  | Description |
+| ------------- | ------------- |
+| Revision |  |
