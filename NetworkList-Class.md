@@ -18,13 +18,15 @@ public class NetworkList
 ```
 
 ### Properties ###
-* WriteTime
-* ProfileGuid
-* Description
-* Source
-* DnsSuffix
-* FirstNetwork
-* DefaultGatewayMac
+```
+WriteTime - 
+ProfileGuid - 
+Description - 
+Source - 
+DnsSuffix - 
+FirstNetwork - 
+DefaultGatewayMac - 
+```
 
 ### Methods ###
 | Name  | Description |
