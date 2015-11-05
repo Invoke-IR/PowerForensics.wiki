@@ -20,11 +20,16 @@ public class AttrDef
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-|  |  |
+* Name
+* Type
+* DisplayRule
+* CollationRule
+* Flags
+* MinSize
+* MaxSize
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| GetInstances(string) |  |
+| GetInstancesByPath(string) |  |
