@@ -32,9 +32,26 @@ public class VolumeBootRecord
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Signature |  |
+| MediaDescriptor |  |
+| BytesPerSector |  |
+| BytesPerCluster |  |
+| BytesPerFileRecord |  |
+| BytesPerIndexBlock |  |
+| ReservedSectors |  |
+| SectorsPerTrack |  |
+| NumberOfHeads |  |
+| HiddenSectors |  |
+| TotalSectors |  |
+| MFTStartIndex |  |
+| MFTMirrStartIndex |  |
+| VolumeSerialNumber |  |
+| CodeSection |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Get(string) |  |
+| GetByPath(string) |  |
+| GetBytes(string) |  |
+| GetBytesByPath(string) |  |
