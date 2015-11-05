@@ -4,6 +4,7 @@
 ```cs
 public class FileName : Attr
 {
+    // Properties
     public readonly string Filename;
     public readonly ushort ParentSequenceNumber;
     public readonly ulong ParentRecordNumber;
