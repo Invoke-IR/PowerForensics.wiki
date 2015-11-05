@@ -9,3 +9,7 @@ public class Sid
 ```
 
 ### Methods ###
+| Name  | Description |
+| ------------- | ------------- |
+| Get() |  |
+| Get(String)  |  |
