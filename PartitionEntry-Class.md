@@ -6,7 +6,7 @@ public class PartitionEntry
 {
     // Properties
     public readonly bool Bootable;
-    public readonly string SystemID;
+    public readonly string SystemId;
     public readonly uint StartSector;
     public readonly uint EndSector;
 }
@@ -15,4 +15,7 @@ public class PartitionEntry
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Bootable |  |
+| SystemId |  |
+| StartSector |  |
+| EndSector |  |
