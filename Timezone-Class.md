@@ -19,9 +19,13 @@ public class Timezone
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| RegistryTimezone |  |
+| dotNetStandardTimezone |  |
+| dotNetDaylightTimezone |  |
+| IsDaylightSavingsTime |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Get() |  |
+| Get(string) |  |
