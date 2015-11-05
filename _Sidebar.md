@@ -63,3 +63,37 @@ Documentation
   * [Rot13](https://github.com/Invoke-IR/PowerForensics/wiki/Rot13-Class)
 
 Cmdlets
+* ConvertTo-ForensicTimeline
+* Copy-FileRaw
+* Format-Hex
+* Get-AlternateDataStream
+* Get-Amcache
+* Get-AttrDef
+* Get-Bitmap
+* Get-BootSector
+* Get-ChildItemRaw
+* Get-ContentRaw
+* Get-FileRecord
+* Get-FileRecordIndex
+* Get-FileSlack
+* Get-GuidPartitionTable
+* Get-Hash
+* Get-MasterBootRecord
+* Get-MftSlack
+* Get-NetworkList
+* Get-PartitionTable
+* Get-Prefetch
+* Get-RegistryKey
+* Get-RegistryValue
+* Get-ScheduledJobRaw
+* Get-Sid
+* Get-Timezone
+* Get-UnallocatedSpace
+* Get-UserAssist
+* Get-UsnJrnl
+* Get-UsnJrnlInformation
+* Get-VolumeBootRecord
+* Get-VolumeInformation
+* Get-VolumeName
+* Invoke-DD
+* Invoke-ForensicTimeline
