@@ -21,6 +21,7 @@ public class StandardInformation : Attr
 ```
 
 ### Properties ###
+```
 BornTime - 
 ModifiedTime - 
 ChangedTime - 
@@ -33,3 +34,4 @@ OwnerId -
 SecurityId - 
 QuotaCharged - 
 UpdateSequenceNumber - 
+```
