@@ -38,6 +38,7 @@ Documentation
   * [ObjectId](https://github.com/Invoke-IR/PowerForensics/wiki/ObjectId-Class)
   * [StandardInformation](https://github.com/Invoke-IR/PowerForensics/wiki/StandardInformation-Class)
   * [UsnJrnl](https://github.com/Invoke-IR/PowerForensics/wiki/UsnJrnl-Class)
+  * [UsnJrnlDetail](https://github.com/Invoke-IR/PowerForensics/wiki/UsnJrnlDetail-Class)
   * [Volume](https://github.com/Invoke-IR/PowerForensics/wiki/Volume-Class)
   * [VolumeBootRecord](https://github.com/Invoke-IR/PowerForensics/wiki/VolumeBootRecord-Class)
   * [VolumeInformation](https://github.com/Invoke-IR/PowerForensics/wiki/VolumeInformation-Class)
