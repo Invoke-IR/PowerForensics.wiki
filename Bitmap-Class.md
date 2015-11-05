@@ -17,5 +17,11 @@ public class Bitmap
 ```
 
 ### Properties ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
 
 ### Methods ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
