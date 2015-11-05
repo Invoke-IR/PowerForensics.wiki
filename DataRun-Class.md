@@ -13,7 +13,9 @@ public class DataRun
 ```
 
 ### Properties ###
-* StartCluster
-* ClusterLength
-* Sparse
-* Compressed
+```
+StartCluster - 
+ClusterLength - 
+Sparse - 
+Compressed - 
+```
