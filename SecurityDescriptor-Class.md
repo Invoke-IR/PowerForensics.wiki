@@ -4,6 +4,7 @@
 ```cs
 public class SecurityDescriptor
 {
+    // Properties
     public readonly SECURITY_KEY_CONTROLS Control;
     public readonly byte[] Owner;
     public readonly byte[] Group;
