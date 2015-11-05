@@ -11,3 +11,6 @@ public class Helper
 ```
 
 ### Methods ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
