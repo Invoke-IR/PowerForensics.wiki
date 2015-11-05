@@ -2,7 +2,7 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class UsnJrnlDetail
 {
     // Properties
     public ulong MaxSize;
