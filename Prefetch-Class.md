@@ -28,15 +28,17 @@ public class Prefetch
 ```
 
 ### Properties ###
-* Version
-* Name
-* Path
-* PathHash
-* DependencyCount
-* PrefetchAccessTime
-* DeviceCount
-* RunCount
-* DependencyCount
+```
+Version - 
+Name - 
+Path - 
+PathHash - 
+DependencyCount - 
+PrefetchAccessTime - 
+DeviceCount - 
+RunCount - 
+DependencyCount - 
+```
 
 ### Methods ###
 | Name  | Description |
