@@ -49,7 +49,6 @@ Documentation
   * [HashedLeaf](https://github.com/Invoke-IR/PowerForensics/wiki/HashedLeaf-Class)
   * [Helper](https://github.com/Invoke-IR/PowerForensics/wiki/Helper-Class)
   * [Leaf](https://github.com/Invoke-IR/PowerForensics/wiki/Leaf-Class)
-  * [LeafItem](https://github.com/Invoke-IR/PowerForensics/wiki/LeafItem-Class)
   * [List](https://github.com/Invoke-IR/PowerForensics/wiki/List-Class)
   * [NamedKey](https://github.com/Invoke-IR/PowerForensics/wiki/NamedKey-Class)
   * [OffsetRecord](https://github.com/Invoke-IR/PowerForensics/wiki/OffsetRecord-Class)
