@@ -13,3 +13,6 @@ public class AttrRef
 ```
 
 ### Properties ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
