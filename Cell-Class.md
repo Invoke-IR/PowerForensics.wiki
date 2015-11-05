@@ -10,3 +10,6 @@ public class Cell
 ```
 
 ### Properties ###
+| Name  | Description |
+| ------------- | ------------- |
+| Allocated |  |
