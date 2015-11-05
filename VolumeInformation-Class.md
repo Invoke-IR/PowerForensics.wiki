@@ -2,14 +2,11 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class VolumeInformation : Attr
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    public readonly Version Version;
+    public readonly ATTR_VOLINFO Flags;
 }
 ```
 
 ### Properties ###
-
-### Methods ###
