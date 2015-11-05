@@ -5,7 +5,7 @@
 public class MasterBootRecord
 {
     // Properties
-    public readonly string MBRSignature;
+    public readonly string MbrSignature;
     public readonly string DiskSignature;
     public readonly byte[] BootCode;
     public readonly PartitionEntry[] PartitionTable;
@@ -22,7 +22,7 @@ public class MasterBootRecord
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-| MBRSignature  |  |
+| MbrSignature  |  |
 | DiskSignature  |  |
 | BootCode |  |
 | PartitionEntry |  |
@@ -30,6 +30,6 @@ public class MasterBootRecord
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-| GetBytes(String) |  |
-| Get(String)  |  |
+| GetBytes(string) |  |
+| Get(string)  |  |
 | GetPartitionTable() |  |
