@@ -17,4 +17,4 @@ public class GuidPartitionTableEntry
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-| Revision |  |
+|  |  |
