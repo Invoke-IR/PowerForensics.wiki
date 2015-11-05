@@ -1,3 +1,9 @@
+
+
+### Syntax ###
+```cs
+public class AlternateDataStream
+{
     // Properties
     public ulong MaxSize;
     public ulong AllocationDelta;
@@ -7,3 +13,9 @@
     // Static Methods
     public static UsnJrnlDetail Get(string path)
     public static byte[] GetBytes(string path)
+}
+```
+
+### Properties ###
+
+### Methods ###
