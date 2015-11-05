@@ -10,3 +10,6 @@ public class HashedLeaf : List
 ```
 
 ### Properties ###
+| Name  | Description |
+| ------------- | ------------- |
+| HashValue |  |
