@@ -2,14 +2,14 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class MasterFileTable
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    // Static Methods
+    public static FileRecord GetRecord(string volume)
+    public static byte[] GetBytes(string volume)
+    public static byte[] GetSlack(string volume)
+    public static byte[] GetSlackByPath(string path)
 }
 ```
-
-### Properties ###
 
 ### Methods ###
