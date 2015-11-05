@@ -23,4 +23,15 @@ public class FileName : Attr
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Filename |  |
+| ParentSequenceNumber |  |
+| ParentRecordNumber |  |
+| Namespace |  |
+| AllocatedSize |  |
+| RealSize |  |
+| Flags |  |
+| ER |  |
+| ModifiedTime |  |
+| AccessedTime |  |
+| ChangedTime |  |
+| BornTime |  |
