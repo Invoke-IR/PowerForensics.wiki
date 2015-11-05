@@ -2,14 +2,21 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class StandardInformation : Attr
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    public readonly DateTime BornTime;
+    public readonly DateTime ModifiedTime;
+    public readonly DateTime ChangedTime;
+    public readonly DateTime AccessedTime;
+    public readonly ATTR_STDINFO_PERMISSION Permission;
+    public readonly uint MaxVersionNumber;
+    public readonly uint VersionNumber;
+    public readonly uint ClassId;
+    public readonly uint OwnerId;
+    public readonly uint SecurityId;
+    public readonly ulong QuotaCharged;
+    public readonly ulong UpdateSequenceNumber;
 }
 ```
 
 ### Properties ###
-
-### Methods ###
