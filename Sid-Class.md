@@ -9,7 +9,5 @@ public class Sid
 ```
 
 ### Methods ###
-| Name  | Description |
-| ------------- | ------------- |
-| Get() |  |
-| Get(String)  |  |
+* [Get()](http://waffle.io/Invoke-IR/PowerForensics)
+* [Get(String)](http://waffle.io/Invoke-IR/PowerForensics)
