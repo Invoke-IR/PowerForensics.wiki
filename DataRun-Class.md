@@ -15,4 +15,7 @@ public class DataRun
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| StartCluster |  |
+| ClusterLength |  |
+| Sparse |  |
+| Compressed |  |
