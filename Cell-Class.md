@@ -4,9 +4,8 @@
 ```cs
 public class Cell
 {
-    internal int Size;
+    // Properties
     public bool Allocated;
-    internal string Signature;
 }
 ```
 
