@@ -30,9 +30,22 @@ public class Prefetch
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Version |  |
+| Name |  |
+| Path |  |
+| PathHash |  |
+| DependencyCount |  |
+| PrefetchAccessTime |  |
+| DeviceCount |  |
+| RunCount |  |
+| DependencyCount |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Get(string) |  |
+| Get(string, bool) |  |
+| GetInstances(string) |  |
+| GetInstances(string, bool) |  |
+| CheckStatus(string) |  |
+| ToString() |  |
