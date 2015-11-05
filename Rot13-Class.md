@@ -10,3 +10,6 @@ static class Rot13
 ```
 
 ### Methods ###
+| Name  | Description |
+| ------------- | ------------- |
+| Transform(string) |  |
