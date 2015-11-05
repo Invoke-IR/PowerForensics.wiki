@@ -2,14 +2,15 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class Volume
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    // Static Methods
+    public static VolumeName GetVolumeName(string volume)
+    public static VolumeName GetVolumeNameByPath(string path)
+    public static VolumeInformation GetVolumeInformation(string volume)
+    public static VolumeInformation GetVolumeInformationByPath(string path)
+    
 }
 ```
-
-### Properties ###
 
 ### Methods ###
