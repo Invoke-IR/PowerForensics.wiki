@@ -2,11 +2,17 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class NonResident : Attr
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    // Properties
+    public readonly ulong AllocatedSize;
+    public readonly ulong RealSize;
+    public readonly ulong InitializedSize;
+    public readonly DataRun[] DataRun;
+
+    // Instance Methods
+    public byte[] GetBytes(string volume)
+    public byte[] GetSlack(string volume)
 }
 ```
 
