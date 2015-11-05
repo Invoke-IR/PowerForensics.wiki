@@ -4,6 +4,7 @@
 ```cs
 public class HashedLeaf : List
 {
+    // Properties
     public readonly uint[] HashValue;
 }
 ```
