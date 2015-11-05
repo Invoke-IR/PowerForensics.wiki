@@ -27,17 +27,19 @@ public class GuidPartitionTable
 ```
 
 ### Properties ###
-* Revision
-* HeaderSize
-* MyLBA
-* AlternateLBA
-* FirstUsableLBA
-* LastUsableLBA
-* DiskGuid
-* PartitionEntryLBA
-* NumberOfPartitionEntries
-* SizeOfPartitionEntry
-* PartitionTable
+```
+Revision
+HeaderSize
+MyLBA
+AlternateLBA
+FirstUsableLBA
+LastUsableLBA
+DiskGuid
+PartitionEntryLBA
+NumberOfPartitionEntries
+SizeOfPartitionEntry
+PartitionTable
+```
 
 ### Methods ###
 | Name  | Description |
