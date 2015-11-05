@@ -15,6 +15,7 @@ Documentation
   * [NetworkList](https://github.com/Invoke-IR/PowerForensics/wiki/NetworkList-Class)
   * [Prefetch](https://github.com/Invoke-IR/PowerForensics/wiki/Prefetch-Class)
   * [ScheduledJob](https://github.com/Invoke-IR/PowerForensics/wiki/ScheduledJob-Class)
+  * [Sid](https://github.com/Invoke-IR/PowerForensics/wiki/Sid-Class)
   * [Timezone](https://github.com/Invoke-IR/PowerForensics/wiki/Timezone-Class)
   * [UserAssist](https://github.com/Invoke-IR/PowerForensics/wiki/UserAssist-Class)
 * PowerForensics.Ntfs
