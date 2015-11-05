@@ -25,9 +25,19 @@ public class Amcache
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| ProductName |  |
+| CompanyName |  |
+| FileSize |  |
+| Description |  |
+| CompileTime |  |
+| ModifiedTime |  |
+| BornTime |  |
+| Path |  |
+| ModifiedTime2 |  |
+| Hash |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| GetInstances(string) |  |
+| GetInstancesByPath(string) |  |
