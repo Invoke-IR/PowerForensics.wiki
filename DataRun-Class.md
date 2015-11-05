@@ -4,6 +4,7 @@
 ```cs
 public class DataRun
 {
+    // Properties
     public readonly long StartCluster;
     public readonly long ClusterLength;
     public readonly bool Sparse;
