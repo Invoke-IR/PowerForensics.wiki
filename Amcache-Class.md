@@ -23,16 +23,18 @@ public class Amcache
 ```
 
 ### Properties ###
-* ProductName
-* CompanyName
-* FileSize
-* Description
-* CompileTime
-* ModifiedTime
-* BornTime
-* Path
-* ModifiedTime2
-* Hash
+```
+ProductName - 
+CompanyName - 
+FileSize - 
+Description - 
+CompileTime - 
+ModifiedTime - 
+BornTime - 
+Path - 
+ModifiedTime2 - 
+Hash - 
+```
 
 ### Methods ###
 | Name  | Description |
