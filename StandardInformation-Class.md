@@ -4,6 +4,7 @@
 ```cs
 public class StandardInformation : Attr
 {
+    // Properties
     public readonly DateTime BornTime;
     public readonly DateTime ModifiedTime;
     public readonly DateTime ChangedTime;
