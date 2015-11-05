@@ -34,21 +34,21 @@ public class UsnJrnl
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| VolumePath |  |
-| Version |  |
-| RecordNumber |  |
-| FileSequenceNumber |  |
-| ParentFileRecordNumber |  |
-| ParentFileSequenceNumber |  |
-| Usn |  |
-| TimeStamp |  |
-| Reason |  |
-| SourceInfo |  |
-| SecurityId |  |
-| FileAttributes |  |
-| FileName |  |
+```
+VolumePath - 
+Version - 
+RecordNumber - 
+FileSequenceNumber - 
+ParentFileRecordNumber - 
+ParentFileSequenceNumber - 
+Usn - 
+TimeStamp - 
+Reason - 
+SourceInfo - 
+SecurityId - 
+FileAttributes - 
+FileName - 
+```
 
 ### Methods ###
 | Name  | Description |
