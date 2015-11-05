@@ -21,13 +21,13 @@ public class ValueKey : Cell
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| HivePath |  |
-| Key |  |
-| DataLength |  |
-| DataType |  |
-| Name |  |
+```
+HivePath - 
+Key - 
+DataLength - 
+DataType - 
+Name - 
+```
 
 ### Methods ###
 | Name  | Description |
