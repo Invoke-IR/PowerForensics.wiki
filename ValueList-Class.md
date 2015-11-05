@@ -10,3 +10,6 @@ public class ValueList : Cell
 ```
 
 ### Properties ###
+| Name  | Description |
+| ------------- | ------------- |
+| Offset |  |
