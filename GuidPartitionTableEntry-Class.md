@@ -15,9 +15,11 @@ public class GuidPartitionTableEntry
 ```
 
 ### Properties ###
-* PartitionTypeGuid
-* UniquePartitionGuid
-* StartingLBA
-* EndingLBA
-* Attributes
-* PartitionName
+```
+PartitionTypeGuid
+UniquePartitionGuid
+StartingLBA
+EndingLBA
+Attributes
+PartitionName
+```
