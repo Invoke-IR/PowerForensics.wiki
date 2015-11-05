@@ -4,6 +4,7 @@
 ```cs
 public class GuidPartitionTableEntry
 {
+    // Properties
     public readonly Guid PartitionTypeGUID;
     public readonly Guid UniquePartitionGUID;
     public readonly ulong StartingLBA;
