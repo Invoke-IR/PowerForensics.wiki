@@ -17,10 +17,8 @@ public class Bitmap
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| Cluster |  |
-| InUse |  |
+* Cluster
+* InUse
 
 ### Methods ###
 | Name  | Description |
