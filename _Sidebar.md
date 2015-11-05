@@ -36,7 +36,6 @@ Documentation
   * [MasterFileTable](https://github.com/Invoke-IR/PowerForensics/wiki/MasterFileTable-Class)
   * [NonResident](https://github.com/Invoke-IR/PowerForensics/wiki/NonResident-Class)
   * [ObjectId](https://github.com/Invoke-IR/PowerForensics/wiki/ObjectId-Class)
-  * [ResidentHeader](https://github.com/Invoke-IR/PowerForensics/wiki/ResidentHeader-Class)
   * [StandardInformation](https://github.com/Invoke-IR/PowerForensics/wiki/StandardInformation-Class)
   * [UsnJrnl](https://github.com/Invoke-IR/PowerForensics/wiki/UsnJrnl-Class)
   * [Volume](https://github.com/Invoke-IR/PowerForensics/wiki/Volume-Class)
