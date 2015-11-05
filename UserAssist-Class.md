@@ -21,9 +21,13 @@ public class UserAssist
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Path |  |
+| RunCount |  |
+| FocusTime |  |
+| LastExecutionTime |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| GetInstances(string) |  |
+| ToString() |  |
