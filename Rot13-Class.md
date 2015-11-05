@@ -4,6 +4,7 @@
 ```cs
 static class Rot13
 {
+    // Static Methods
     public static string Transform(string value)
 }
 ```
