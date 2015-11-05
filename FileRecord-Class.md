@@ -57,32 +57,30 @@ public class FileRecord
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| VolumePath |  |
-| LogFileSequenceNumber |  |
-| SequenceNumber |  |
-| Hardlinks |  |
-| Deleted |  |
-| Directory |  |
-| RealSize |  |
-| AllocatedSize |  |
-| ReferenceToBase |  |
-| RecordNumber |  |
-| Attribute |  |
-| ModifiedTime |  |
-| AccessedTime |  |
-| ChangedTime |  |
-| BornTime |  |
-| Permission |  |
-| FullName |  |
-| Name |  |
-| ParentSequenceNumber |  |
-| ParentRecordNumber |  |
-| FNModifiedTime |  |
-| FNAccessedTime |  |
-| FNChangedTime |  |
-| FNBornTime |  |
+VolumePath - 
+LogFileSequenceNumber - 
+SequenceNumber - 
+Hardlinks - 
+Deleted - 
+Directory - 
+RealSize - 
+AllocatedSize - 
+ReferenceToBase - 
+RecordNumber - 
+Attribute - 
+ModifiedTime - 
+AccessedTime - 
+ChangedTime - 
+BornTime - 
+Permission - 
+FullName - 
+Name - 
+ParentSequenceNumber - 
+ParentRecordNumber - 
+FNModifiedTime - 
+FNAccessedTime - 
+FNChangedTime - 
+FNBornTime - 
 
 ### Methods ###
 | Name  | Description |
