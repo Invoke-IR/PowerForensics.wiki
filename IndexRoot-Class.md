@@ -2,14 +2,15 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class IndexRoot : Attr
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    public readonly ATTR_TYPE AttributeType;
+    public readonly uint CollationSortingRule;
+    public readonly uint IndexSize;
+    public readonly byte ClustersPerIndexRecord;
+    public readonly INDEX_ROOT_FLAGS Flags;
+    public readonly IndexEntry[] Entries;
 }
 ```
 
 ### Properties ###
-
-### Methods ###
