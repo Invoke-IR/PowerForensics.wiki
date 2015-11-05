@@ -15,4 +15,7 @@ public class MasterFileTable
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| GetRecord(string) |  |
+| GetBytes(string) |  |
+| GetSlack(string) |  |
+| GetSlackByPath(string) |  |
