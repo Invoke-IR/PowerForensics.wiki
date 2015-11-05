@@ -12,3 +12,6 @@ class Hash
 ```
 
 ### Methods ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
