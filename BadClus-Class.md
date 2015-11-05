@@ -11,5 +11,7 @@ public class BadClus
 ```
 
 ### Properties ###
-* Cluster
-* Bad
+```
+Cluster - 
+Bad - 
+```
