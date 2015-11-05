@@ -60,7 +60,6 @@ Documentation
   * [ValuesList](https://github.com/Invoke-IR/PowerForensics/wiki/ValueList-Class)
 * PowerForensics.Utilities
   * [DD](https://github.com/Invoke-IR/PowerForensics/wiki/DD-Class)
-  * [Hash](https://github.com/Invoke-IR/PowerForensics/wiki/Hash-Class)
   * [Rot13](https://github.com/Invoke-IR/PowerForensics/wiki/Rot13-Class)
 
 Cmdlets
