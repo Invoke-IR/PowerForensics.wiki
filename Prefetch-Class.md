@@ -28,5 +28,11 @@ public class Prefetch
 ```
 
 ### Properties ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
 
 ### Methods ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
