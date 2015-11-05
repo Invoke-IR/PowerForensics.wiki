@@ -4,6 +4,7 @@
 ```cs
 public class List
 {
+    // Properties
     public int Size;
     public string Signature;
     public bool Allocated;
