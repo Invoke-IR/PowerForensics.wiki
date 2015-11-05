@@ -4,6 +4,7 @@
 ```cs
 public class IndexRoot : Attr
 {
+    // Properties
     public readonly ATTR_TYPE AttributeType;
     public readonly uint CollationSortingRule;
     public readonly uint IndexSize;
