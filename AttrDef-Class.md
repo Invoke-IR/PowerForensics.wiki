@@ -20,13 +20,15 @@ public class AttrDef
 ```
 
 ### Properties ###
-* Name
-* Type
-* DisplayRule
-* CollationRule
-* Flags
-* MinSize
-* MaxSize
+```
+Name - 
+Type - 
+DisplayRule - 
+CollationRule - 
+Flags - 
+MinSize - 
+MaxSize - 
+```
 
 ### Methods ###
 | Name  | Description |
