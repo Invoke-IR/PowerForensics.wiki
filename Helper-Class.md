@@ -13,4 +13,5 @@ public class Helper
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| GetHiveBytes(string) |  |
+| GetRootKey(string) |  |
