@@ -14,3 +14,6 @@ public class List
 ```
 
 ### Properties ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
