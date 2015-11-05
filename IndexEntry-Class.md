@@ -20,7 +20,7 @@ public class IndexEntry
 | ------------- | ------------- |
 | RecordNumber |  |
 | Directory |  |
-| FileName |  |
+| Filename |  |
 | FullName |  |
 
 ### Methods ###
