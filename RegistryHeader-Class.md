@@ -24,6 +24,9 @@ public class RegistryHeader
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
+| Signature |  |
+|  |  |
+|  |  |
 |  |  |
 
 ### Methods ###
