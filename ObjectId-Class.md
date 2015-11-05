@@ -2,14 +2,13 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class ObjectId : Attr
 {
-    public readonly string FullName;
-    public readonly string Name;
-    public readonly string StreamName;
+    public readonly Guid ObjectIdGuid;
+    public readonly Guid BirthVolumeId;
+    public readonly Guid BirthObjectId;
+    public readonly Guid BirthDomainId;
 }
 ```
 
 ### Properties ###
-
-### Methods ###
