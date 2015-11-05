@@ -11,7 +11,7 @@ public class SecurityKey : Cell
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| ReferenceCount |  |
-| Descriptor |  |
+```
+ReferenceCount - 
+Descriptor - 
+```
