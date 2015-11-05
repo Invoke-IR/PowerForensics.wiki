@@ -20,12 +20,10 @@ public class MasterBootRecord
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| MbrSignature  |  |
-| DiskSignature  |  |
-| BootCode |  |
-| PartitionEntry |  |
+* MbrSignature
+* DiskSignature
+* BootCode
+* PartitionEntry
 
 ### Methods ###
 | Name  | Description |
