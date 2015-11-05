@@ -25,15 +25,15 @@ public class NamedKey : Cell
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| HivePath |  |
-| WriteTime |  |
-| NumberOfSubKeys |  |
-| NumberOfVolatileSubKeys |  |
-| NumberOfValues |  |
-| FullName |  |
-| Name |  |
+```
+HivePath - 
+WriteTime - 
+NumberOfSubKeys - 
+NumberOfVolatileSubKeys - 
+NumberOfValues - 
+FullName - 
+Name - 
+```
 
 ### Methods ###
 | Name  | Description |
