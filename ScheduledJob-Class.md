@@ -35,27 +35,25 @@ public class ScheduledJob
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| ProductVersion |  |
-| FileVersion |  |
-| Uuid |  |
-| ErrorRetryCount |  |
-| ErrorRetryInterval |  |
-| IdleDeadline |  |
-| IdleWait |  |
-| MaximumRuntime |  |
-| ExitCode |  |
-| Status |  |
-| Flags |  |
-| RunTime |  |
-| RunningInstanceCount |  |
-| ApplicationName |  |
-| Parameters |  |
-| WorkingDirectory |  |
-| Author |  |
-| Comment |  |
-| StartTime |  |
+* ProductVersion
+* FileVersion
+* Uuid
+* ErrorRetryCount
+* ErrorRetryInterval
+* IdleDeadline
+* IdleWait
+* MaximumRuntime
+* ExitCode
+* Status
+* Flags
+* RunTime
+* RunningInstanceCount
+* ApplicationName
+* Parameters
+* WorkingDirectory
+* Author
+* Comment
+* StartTime
 
 ### Methods ###
 | Name  | Description |
