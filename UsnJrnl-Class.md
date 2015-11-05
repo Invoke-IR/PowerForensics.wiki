@@ -36,9 +36,26 @@ public class UsnJrnl
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| VolumePath |  |
+| Version |  |
+| RecordNumber |  |
+| FileSequenceNumber |  |
+| ParentFileRecordNumber |  |
+| ParentFileSequenceNumber |  |
+| Usn |  |
+| TimeStamp |  |
+| Reason |  |
+| SourceInfo |  |
+| SecurityId |  |
+| FileAttributes |  |
+| FileName |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Get(string, ulong) |  |
+| GetInstances(string) |  |
+| GetInstancesByPath(string) |  |
+| GetFileRecord() |  |
+| GetParentFileRecord() |  |
+| ToString() |  |
