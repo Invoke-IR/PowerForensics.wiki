@@ -17,5 +17,11 @@ public class NonResident : Attr
 ```
 
 ### Properties ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
 
 ### Methods ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
