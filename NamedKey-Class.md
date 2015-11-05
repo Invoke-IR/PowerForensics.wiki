@@ -25,5 +25,11 @@ public class NamedKey : Cell
 ```
 
 ### Properties ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
 
 ### Methods ###
+| Name  | Description |
+| ------------- | ------------- |
+|  |  |
