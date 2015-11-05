@@ -17,10 +17,12 @@ public class Timezone
 ```
 
 ### Properties ###
-* RegistryTimezone
-* dotNetStandardTimezone
-* dotNetDaylightTimezone
-* IsDaylightSavingsTime
+```
+RegistryTimezone - 
+dotNetStandardTimezone - 
+dotNetDaylightTimezone - 
+IsDaylightSavingsTime - 
+```
 
 ### Methods ###
 | Name  | Description |
