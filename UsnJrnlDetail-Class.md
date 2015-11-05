@@ -17,12 +17,12 @@ public class UsnJrnlDetail
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| MaxSize |  |
-| AllocationDelta |  |
-| UsnId |  |
-| LowestUsn |  |
+```
+MaxSize - 
+AllocationDelta - 
+UsnId - 
+LowestUsn - 
+```
 
 ### Methods ###
 | Name  | Description |
