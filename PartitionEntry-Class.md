@@ -4,6 +4,7 @@
 ```cs
 public class PartitionEntry
 {
+    // Properties
     public readonly bool Bootable;
     public readonly string SystemID;
     public readonly uint StartSector;
