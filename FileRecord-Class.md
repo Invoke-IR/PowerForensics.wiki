@@ -2,7 +2,7 @@
 
 ### Syntax ###
 ```cs
-public class AlternateDataStream
+public class FileRecord
 {
     // Properties
     public readonly string VolumePath;
@@ -59,9 +59,49 @@ public class AlternateDataStream
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| VolumePath |  |
+| LogFileSequenceNumber |  |
+| SequenceNumber |  |
+| Hardlinks |  |
+| Deleted |  |
+| Directory |  |
+| RealSize |  |
+| AllocatedSize |  |
+| ReferenceToBase |  |
+| RecordNumber |  |
+| Attribute |  |
+| ModifiedTime |  |
+| AccessedTime |  |
+| ChangedTime |  |
+| BornTime |  |
+| Permission |  |
+| FullName |  |
+| Name |  |
+| ParentSequenceNumber |  |
+| ParentRecordNumber |  |
+| FNModifiedTime |  |
+| FNAccessedTime |  |
+| FNChangedTime |  |
+| FNBornTime |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Get(string, bool) |  |
+| Get(string, int, bool) |  |
+| GetInstances(string) |  |
+| GetInstancesByPath(string) |  |
+| GetRecordBytes(string) |  |
+| GetRecordBytes(string, int) |  |
+| GetContent() |  |
+| GetContent(string) |  |
+| CopyFile(string) |  |
+| CopyFile(string, string) |  |
+| GetChild() |  |
+| GetParent() |  |
+| GetUsnJrnl() |  |
+| GetSlack() |  |
+| GetMftSlack() |  |
+| GetHash(string) |  |
+| GetHash(string, string) |  |
+| ToString() |  |
