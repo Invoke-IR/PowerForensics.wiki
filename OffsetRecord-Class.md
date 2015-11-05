@@ -11,7 +11,7 @@ public class OffsetRecord
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| RelativeOffset |  |
-| Hash |  |
+```
+RelativeOffset - 
+Hash - 
+```
