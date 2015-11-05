@@ -27,9 +27,19 @@ public class NamedKey : Cell
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| HivePath |  |
+| WriteTime |  |
+| NumberOfSubKeys |  |
+| NumberOfVolatileSubKeys |  |
+| NumberOfValues |  |
+| FullName |  |
+| Name |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| GetInstances(string, string) |  |
+| GetInstancesRecurse(string) |  |
+| GetValues() |  |
+| GetSubKeys() |  |
+| GetSecurityKey() |  |
