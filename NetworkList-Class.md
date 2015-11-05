@@ -20,9 +20,16 @@ public class NetworkList
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| WriteTime |  |
+| ProfileGuid |  |
+| Description |  |
+| Source |  |
+| DnsSuffix |  |
+| FirstNetwork |  |
+| DefaultGatewayMac |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| GetInstances() |  |
+| GetInstances(string) |  |
