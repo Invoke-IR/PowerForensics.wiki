@@ -22,17 +22,17 @@ public class RegistryHeader
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| Signature |  |
-| PrimarySequenceNumber |  |
-| SecondarySequenceNumber |  |
-| ModificationTime |  |
-| Version |  |
-| FileType |  |
-| RootKeyOffset |  |
-| HiveBinDataSize |  |
-| Checksum |  |
+```
+Signature - 
+PrimarySequenceNumber - 
+SecondarySequenceNumber - 
+ModificationTime - 
+Version - 
+FileType - 
+RootKeyOffset - 
+HiveBinDataSize - 
+Checksum - 
+```
 
 ### Methods ###
 | Name  | Description |
