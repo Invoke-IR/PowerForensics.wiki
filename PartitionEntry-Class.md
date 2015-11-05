@@ -13,7 +13,9 @@ public class PartitionEntry
 ```
 
 ### Properties ###
-* Bootable
-* SystemId
-* StartSector
-* EndSector
+```
+Bootable - 
+SystemId - 
+StartSector - 
+EndSector - 
+```
