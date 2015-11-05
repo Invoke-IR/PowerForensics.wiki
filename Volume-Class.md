@@ -16,4 +16,7 @@ public class Volume
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| GetVolumeName(string) |  |
+| GetVolumeNameByPath(string) |  |
+| GetVolumeInformation(string) |  |
+| GetVolumeInformationByPath(string) |  |
