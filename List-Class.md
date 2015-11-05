@@ -16,4 +16,8 @@ public class List
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Size |  |
+| Signature |  |
+| Allocated |  |
+| Count |  |
+| Offset |  |
