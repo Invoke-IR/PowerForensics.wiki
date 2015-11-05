@@ -36,9 +36,30 @@ public class ForensicTimeline
 ### Properties ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Date |  |
+| ActivityType |  |
+| Source |  |
+| User |  |
+| ComputerName |  |
+| FileName |  |
+| Index |  |
+| Comment |  |
 
 ### Methods ###
 | Name  | Description |
 | ------------- | ------------- |
-|  |  |
+| Get(Amcache) |  |
+| GetInstances(Amcache[]) |  |
+| Get(Prefetch) |  |
+| GetInstances(Prefetch[]) |  |
+| Get(ScheduledJob) |  |
+| GetInstances(ScheduledJob[]) |  |
+| Get(UserAssist) |  |
+| GetInstances(UserAssist[]) |  |
+| Get(FileRecord) |  |
+| GetInstances(FileRecord[]) |  |
+| Get(UsnJrnl) |  |
+| GetInstances(UsnJrnl[]) |  |
+| Get(NamedKey) |  |
+| GetInstances(NamedKey[]) |  |
+| ToFriendlyString(ACTIVITY_TYPE) |  |
