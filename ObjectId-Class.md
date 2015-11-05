@@ -13,9 +13,9 @@ public class ObjectId : Attr
 ```
 
 ### Properties ###
-| Name  | Description |
-| ------------- | ------------- |
-| ObjectIdGuid |  |
-| BirthVolumeId |  |
-| BirthObjectId |  |
-| BirthDomainId |  |
+```
+ObjectIdGuid - 
+BirthVolumeId - 
+BirthObjectId - 
+BirthDomainId - 
+```
