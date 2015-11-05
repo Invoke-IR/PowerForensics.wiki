@@ -11,14 +11,11 @@ public class GuidPartitionTable
     public readonly ulong AlternateLBA;
     public readonly ulong FirstUsableLBA;
     public readonly ulong LastUsableLBA;
-    public readonly Guid DiskGUID;
+    public readonly Guid DiskGuid;
     public readonly ulong PartitionEntryLBA;
     public readonly uint NumberOfPartitionEntries;
     public readonly uint SizeOfPartitionEntry;
     public readonly GuidPartitionTableEntry[] PartitionTable;
-
-    // Constructors
-    public GuidPartitionTable(string devicePath)
 
     // Static Methods
     public static byte[] GetBytes(string devicePath)
@@ -30,7 +27,23 @@ public class GuidPartitionTable
 ```
 
 ### Properties ###
-
-### Constructors ###
+| Name  | Description |
+| ------------- | ------------- |
+| Revision |  |
+| HeaderSize  |  |
+| MyLBA |  |
+| AlternateLBA | |
+| FirstUsableLBA | |
+| LastUsableLBA | |
+| DiskGuid | |
+| PartitionEntryLBA | |
+| NumberOfPartitionEntries | |
+| SizeOfPartitionEntry | |
+| PartitionTable | |
 
 ### Methods ###
+| Name  | Description |
+| ------------- | ------------- |
+| GetBytes(String) |  |
+| Get(String)  |  |
+| GetPartitionTable() |  |
