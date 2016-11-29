@@ -1,4 +1,4 @@
-### Syntax ###
+## Syntax
 ```cs
 public class NetworkList
 {
@@ -17,19 +17,15 @@ public class NetworkList
 }
 ```
 
-### Properties ###
-```
-WriteTime - 
-ProfileGuid - 
-Description - 
-Source - 
-DnsSuffix - 
-FirstNetwork - 
-DefaultGatewayMac - 
-```
+## Properties
+#### WriteTime - 
+#### ProfileGuid - 
+#### Description - 
+#### Source - 
+#### DnsSuffix - 
+#### FirstNetwork - 
+#### DefaultGatewayMac - 
 
-### Methods ###
-| Name  | Description |
-| ------------- | ------------- |
-| GetInstances() |  |
-| GetInstances(string) |  |
+## Methods
+#### GetInstances()
+#### GetInstances(string)
