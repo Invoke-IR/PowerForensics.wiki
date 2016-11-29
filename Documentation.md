@@ -1,0 +1,2 @@
+* PowerForensics
+* PowerForensics.Artifact
