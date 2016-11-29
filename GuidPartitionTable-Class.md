@@ -1,6 +1,6 @@
 
 
-### Syntax ###
+## Syntax ##
 ```cs
 public class GuidPartitionTable
 {
@@ -26,7 +26,7 @@ public class GuidPartitionTable
 }
 ```
 
-### Properties ###
+## Properties ##
 ```
 Revision
 HeaderSize
@@ -41,7 +41,7 @@ SizeOfPartitionEntry
 PartitionTable
 ```
 
-### Methods ###
+## Methods
 | Name  | Description |
 | ------------- | ------------- |
 | GetBytes(string) |  |
