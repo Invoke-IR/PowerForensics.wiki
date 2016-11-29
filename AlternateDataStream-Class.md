@@ -1,6 +1,6 @@
 
 
-### Syntax ###
+## Syntax
 ```cs
 public class AlternateDataStream
 {
@@ -11,9 +11,7 @@ public class AlternateDataStream
 }
 ```
 
-### Properties ###
-```
-FullName - 
-Name - 
-StreamName - 
-```
+## Properties
+#### FullName - 
+#### Name - 
+#### StreamName - 
