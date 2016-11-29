@@ -1,6 +1,6 @@
 
 
-### Syntax ###
+## Syntax
 ```cs
 public class GuidPartitionTableEntry
 {
@@ -14,12 +14,10 @@ public class GuidPartitionTableEntry
 }
 ```
 
-### Properties ###
-```
-PartitionTypeGuid
-UniquePartitionGuid
-StartingLBA
-EndingLBA
-Attributes
-PartitionName
-```
+## Properties
+#### PartitionTypeGuid
+#### UniquePartitionGuid
+#### StartingLBA
+#### EndingLBA
+#### Attributes
+#### PartitionName
