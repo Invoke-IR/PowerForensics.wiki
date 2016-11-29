@@ -1,6 +1,6 @@
 
 
-### Syntax ###
+## Syntax
 ```cs
 public class Amcache
 {
@@ -22,22 +22,18 @@ public class Amcache
 }
 ```
 
-### Properties ###
-```
-ProductName - 
-CompanyName - 
-FileSize - 
-Description - 
-CompileTime - 
-ModifiedTime - 
-BornTime - 
-Path - 
-ModifiedTime2 - 
-Hash - 
-```
+## Properties
+#### ProductName - 
+#### CompanyName - 
+#### FileSize - 
+#### Description - 
+#### CompileTime - 
+#### ModifiedTime - 
+#### BornTime - 
+#### Path - 
+#### ModifiedTime2 - 
+#### Hash - 
 
-### Methods ###
-| Name  | Description |
-| ------------- | ------------- |
-| GetInstances(string) |  |
-| GetInstancesByPath(string) |  |
+### Methods
+#### GetInstances(string)
+#### GetInstancesByPath(string)
