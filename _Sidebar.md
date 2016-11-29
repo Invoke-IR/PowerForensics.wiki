@@ -3,7 +3,7 @@
 Getting Started
 * [Installation](https://github.com/Invoke-IR/PowerForensics/wiki/Installation)
 
-Documentation
+[Documentation](https://github.com/Invoke-IR/PowerForensics/wiki/Documentation)
 * PowerForensics
   * [GuidPartitionTable](https://github.com/Invoke-IR/PowerForensics/wiki/GuidPartitionTable-Class)
   * [GuidPartitionTableEntry](https://github.com/Invoke-IR/PowerForensics/wiki/GuidPartitionTableEntry-Class)
