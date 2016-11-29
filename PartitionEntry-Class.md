@@ -1,6 +1,6 @@
 
 
-### Syntax ###
+## Syntax
 ```cs
 public class PartitionEntry
 {
@@ -12,10 +12,8 @@ public class PartitionEntry
 }
 ```
 
-### Properties ###
-```
-Bootable - 
-SystemId - 
-StartSector - 
-EndSector - 
-```
+## Properties
+#### Bootable - 
+#### SystemId - 
+#### StartSector - 
+### EndSector - 
