@@ -1,6 +1,6 @@
 
 
-### Syntax ###
+## Syntax
 ```cs
 public class MasterBootRecord
 {
@@ -19,17 +19,13 @@ public class MasterBootRecord
 }
 ```
 
-### Properties ###
-```
-MbrSignature - 
-DiskSignature - 
-BootCode - 
-PartitionEntry - 
-```
+## Properties
+#### MbrSignature - 
+#### DiskSignature - 
+#### BootCode - 
+#### PartitionEntry - 
 
-### Methods ###
-| Name  | Description |
-| ------------- | ------------- |
-| GetBytes(string) |  |
-| Get(string)  |  |
-| GetPartitionTable() |  |
+## Methods
+#### GetBytes(string)
+#### Get(string)
+#### GetPartitionTable()
