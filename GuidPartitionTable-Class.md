@@ -1,6 +1,6 @@
 
 
-## Syntax ##
+## Syntax
 ```cs
 public class GuidPartitionTable
 {
@@ -26,24 +26,20 @@ public class GuidPartitionTable
 }
 ```
 
-## Properties ##
-```
-Revision
-HeaderSize
-MyLBA
-AlternateLBA
-FirstUsableLBA
-LastUsableLBA
-DiskGuid
-PartitionEntryLBA
-NumberOfPartitionEntries
-SizeOfPartitionEntry
-PartitionTable
-```
+## Properties
+#### Revision
+#### HeaderSize
+#### MyLBA
+#### AlternateLBA
+#### FirstUsableLBA
+#### LastUsableLBA
+#### DiskGuid
+#### PartitionEntryLBA
+#### NumberOfPartitionEntries
+#### SizeOfPartitionEntry
+#### PartitionTable
 
 ## Methods
-| Name  | Description |
-| ------------- | ------------- |
-| GetBytes(string) |  |
-| Get(string)  |  |
-| GetPartitionTable() |  |
+#### GetBytes(string)
+#### Get(string)
+#### GetPartitionTable()
