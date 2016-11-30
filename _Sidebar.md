@@ -64,7 +64,7 @@ Getting Started
 
 Cmdlets
 * [ConvertTo-ForensicTimeline](https://github.com/Invoke-IR/PowerForensics/wiki/ConvertTo-ForensicTimeline)
-* [Copy-FileRaw](https://github.com/Invoke-IR/PowerForensics/wiki/Copy-FileRaw)
+* [Copy-ForensicFile](https://github.com/Invoke-IR/PowerForensics/blob/master/Modules/PowerForensics/docs/Copy-ForensicFile.md)
 * [Format-Hex](https://github.com/Invoke-IR/PowerForensics/wiki/Format-Hex)
 * [Get-AlternateDataStream](https://github.com/Invoke-IR/PowerForensics/wiki/Get-AlternateDataStream)
 * [Get-Amcache](https://github.com/Invoke-IR/PowerForensics/wiki/Get-Amcache)
